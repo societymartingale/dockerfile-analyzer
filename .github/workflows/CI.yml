@@ -31,7 +31,7 @@ jobs:
           # Keep in sync with requires-python in pyproject.toml (PyO3 needs a
           # matching libpython for clippy on --all-targets).
           python-version: "3.14"
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           # A commit pin does not get the branch-name default of stable.
           toolchain: stable
@@ -60,7 +60,7 @@ jobs:
           # Keep in sync with requires-python in pyproject.toml (PyO3 needs a
           # matching libpython for linking the test binary).
           python-version: "3.14"
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           # A commit pin does not get the branch-name default of stable.
           toolchain: stable
@@ -90,7 +90,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           allow-prereleases: true
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           # A commit pin does not get the branch-name default of stable.
           toolchain: stable
